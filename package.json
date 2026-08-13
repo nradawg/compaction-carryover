@@ -1,0 +1,25 @@
+{
+  "name": "compaction-carryover",
+  "version": "0.1.0",
+  "description": "Transcript compaction that provably carries forward ids, paths and open obligations. Hysteresis instead of a single high water mark, and a generation counter that forbids summarizing a summary.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["llm", "context", "compaction", "summarization", "agents", "transcript", "hysteresis"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nradawg/compaction-carryover.git"
+  },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "@types/node": "^26.1.2", "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
